@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookApp2", "BookApp2.csproj", "{D406FDE4-6513-46CE-A504-A37F9919845C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		Book.cs = Book.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D406FDE4-6513-46CE-A504-A37F9919845C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D406FDE4-6513-46CE-A504-A37F9919845C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D406FDE4-6513-46CE-A504-A37F9919845C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D406FDE4-6513-46CE-A504-A37F9919845C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A6ED515E-5CF3-44B7-A516-28D8BD104BED}
+	EndGlobalSection
+EndGlobal
